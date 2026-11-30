@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><script src="https://myhub.ia.br/canvas-vendor/tailwind.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escola Portinari | Matrículas 2027 Abertas</title>
+<meta name="description" content="Matrículas 2027 abertas na Escola Portinari. Maternal 1 ao 5º ano, com ensino bilíngue e robótica.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Google Ads: troque AW-XXXXXXXXXX pelo seu ID -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-XXXXXXXXXX');
+</script>
+
+<style>
+:root{--laranja:#f97316;--azul:#3b3494;--verde:#22c55e;--vermelho:#ef4444;--bege:#fff7ed;--rosa-claro:#fee2e2;--cinza:#4b5563;--cinza-claro:#6b7280;--escuro:#1f2937;--borda:rgba(0,0,0,0.08)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Fredoka",sans-serif;line-height:1.6;color:var(--escuro)}
+.container{width:90%;max-width:1200px;margin:0 auto}
+.nav-link{text-decoration:none;color:var(--escuro);font-weight:500;margin-left:1.5rem;transition:color .3s}
+.nav-link:hover{color:var(--laranja)}
+.btn-principal{display:inline-block;padding:1rem 2.2rem;border-radius:10px;background:var(--laranja);color:#fff;text-decoration:none;font-weight:700;font-size:1.05rem;transition:all .3s;box-shadow:0 4px 12px rgba(249,115,22,.25)}
+.btn-principal:hover{background:#ea580c;transform:translateY(-2px);box-shadow:0 6px 18px rgba(249,115,22,.35)}
+.btn-branco{display:inline-block;padding:1rem 2.2rem;border-radius:10px;background:#fff;color:var(--azul);text-decoration:none;font-weight:700;font-size:1.05rem;transition:all .3s}
+.btn-branco:hover{transform:translateY(-2px)}
+.link-secretaria{display:inline-block;margin-top:1rem;color:var(--azul);font-weight:500;font-size:.95rem;text-decoration:underline}
+.link-secretaria:hover{color:var(--laranja)}
+.cartao{background:#fff;padding:2rem;border-radius:14px;box-shadow:0 4px 15px rgba(0,0,0,.05);border:1px solid var(--borda);transition:transform .3s}
+.cartao:hover{transform:translateY(-4px)}
+.foto-espaco{width:100%;height:220px;object-fit:cover;border-radius:12px;transition:transform .3s;display:block}
+.item-galeria:hover .foto-espaco{transform:scale(1.03)}
+.secao-titulo{text-align:center;margin-bottom:3rem}
+.secao-titulo h2{font-size:2.1rem;color:var(--azul);margin-bottom:.6rem}
+.secao-titulo p{font-size:1.1rem;color:var(--cinza-claro)}
+.cta-fixo{display:none}
+@media(max-width:900px){
+  .hero-conteudo,.grade-estrutura,.grade-solucoes,.turmas-lista,.grade-depoimentos{grid-template-columns:1fr!important}
+  .nav-links{display:none}
+  .hero h1{font-size:2rem!important}
+  .cta-fixo{display:block;position:fixed;bottom:0;left:0;width:100%;padding:.7rem 5%;background:#fff;box-shadow:0 -2px 12px rgba(0,0,0,.1);z-index:60}
+  .cta-fixo a{display:block;text-align:center;width:100%}
+  body{padding-bottom:70px}
+}
+</style>
+</head>
+<body>
+<div style="background:#fff;">
+
+  <!-- CABEÇALHO -->
+  <header style="background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.05);position:absolute;top:0;left:0;width:100%;z-index:50;">
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;padding:.8rem 0;">
+      <div style="display:flex;align-items:center;gap:12px;">
+        <img src="img/logo.png" alt="Escola Portinari" style="height:55px;width:auto;" onerror="this.style.display='none'">
+        <span style="font-size:1.5rem;font-weight:700;color:var(--azul);">Escola Portinari</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#inicio" class="nav-link">Início</a>
+        <a href="#estrutura" class="nav-link">Nossa Estrutura</a>
+        <a href="#ensino" class="nav-link">Ensino</a>
+        <a href="#turmas" class="nav-link">Turmas</a>
+        <a href="#investimento" class="nav-link">Investimento</a>
+        <a href="#depoimentos" class="nav-link">Depoimentos</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero" style="padding:8rem 0 5rem;background:linear-gradient(135deg,#fff7ed 0%,#ffedd5 100%);">
+    <div class="container">
+      <div class="hero-conteudo" style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;">
+        <div>
+          <h1 style="font-size:2.6rem;line-height:1.2;margin-bottom:1.2rem;color:var(--azul);">
+            Matrículas 2027 <span style="color:var(--laranja);">Abertas!</span><br>
+            Garanta já sua vaga!
+          </h1>
+          <p style="font-size:1.15rem;margin-bottom:1.5rem;color:var(--cinza);">
+            Uma educação que acolhe, ensina e prepara para o futuro. Do Maternal 1 ao 5º ano, com metodologia de excelência e carinho.
+          </p>
+          <p style="font-size:1rem;margin-bottom:1.5rem;color:var(--azul);font-style:italic;font-weight:500;">
+            "Escola Portinari, juntos voamos mais alto!"
+          </p>
+          <div style="background:var(--rosa-claro);border-left:4px solid var(--vermelho);padding:1rem;margin-bottom:1.5rem;border-radius:0 8px 8px 0;">
+            <strong style="color:var(--vermelho);">✓</strong> <strong>Vagas abertas para todas as turmas!</strong>
+          </div>
+          <a href="https://bit.ly/RoboPort" target="_blank" rel="noopener" class="btn-principal" data-cta="chatbot" data-local="hero">Agendar Visita</a>
+          <br>
+          <a href="https://wa.me/5573998303999?text=Olá! Tenho interesse em matrícula na Escola Portinari e gostaria de mais informações." target="_blank" rel="noopener" class="link-secretaria" data-cta="secretaria" data-local="hero">Prefere falar direto com a Secretaria?</a>
+        </div>
+        <div style="background:linear-gradient(135deg,#ddd6fe,#bfdbfe);border-radius:16px;height:380px;display:flex;align-items:center;justify-content:center;overflow:hidden;">
+          <img src="img/fachada.jpg" alt="Fachada da Escola Portinari" width="1200" height="760" style="width:100%;height:100%;object-fit:cover;border-radius:16px;" onerror="this.style.display='none'" fetchpriority="high">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESTRUTURA -->
+  <section id="estrutura" style="padding:4.5rem 0;">
+    <div class="container">
+      <div class="secao-titulo">
+        <h2>Nossa Estrutura</h2>
+        <p>Ambientes preparados para acolher, ensinar e inspirar.</p>
+      </div>
+      <div class="grade-estrutura" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;">
+        <div class="item-galeria cartao" style="padding:0;overflow:hidden;">
+          <img src="img/biblioteca.jpg" alt="Biblioteca" class="foto-espaco" onerror="this.style.display='none'" loading="lazy">
+          <div style="padding:1rem 1.2rem;"><h3 style="color:var(--azul);font-size:1.1rem;">Biblioteca</h3></div>
+        </div>
+        <div class="item-galeria cartao" style="padding:0;overflow:hidden;">
+          <img src="img/deck.jpg" alt="Deck de entrada e saída dos alunos" class="foto-espaco" onerror="this.style.display='none'" loading="lazy">
+          <div style="padding:1rem 1.2rem;"><h3 style="color:var(--azul);font-size:1.1rem;">Deck (Entrada-Saída dos Alunos)</h3></div>
+        </div>
+        <div class="item-galeria cartao" style="padding:0;overflow:hidden;">
+          <img src="img/parquinho.jpg" alt="Parquinho" class="foto-espaco" onerror="this.style.display='none'" loading="lazy">
+          <div style="padding:1rem 1.2rem;"><h3 style="color:var(--azul);font-size:1.1rem;">Parquinho</h3></div>
+        </div>
+        <div class="item-galeria cartao" style="padding:0;overflow:hidden;">
+          <img src="img/patio.jpg" alt="Pátio" class="foto-espaco" onerror="this.style.display='none'" loading="lazy">
+          <div style="padding:1rem 1.2rem;"><h3 style="color:var(--azul);font-size:1.1rem;">Pátio</h3></div>
+        </div>
+        <div class="item-galeria cartao" style="padding:0;overflow:hidden;">
+          <img src="img/piscina.jpg" alt="Piscina" class="foto-espaco" onerror="this.style.display='none'" loading="lazy">
+          <div style="padding:1rem 1.2rem;"><h3 style="color:var(--azul);font-size:1.1rem;">Piscina</h3></div>
+        </div>
+        <div class="item-galeria cartao" style="padding:0;overflow:hidden;">
+          <img src="img/quadra.jpg" alt="Quadra esportiva" class="foto-espaco" onerror="this.style.display='none'" loading="lazy">
+          <div style="padding:1rem 1.2rem;"><h3 style="color:var(--azul);font-size:1.1rem;">Quadra Esportiva</h3></div>
+        </div>
+        <div class="item-galeria cartao" style="padding:0;overflow:hidden;">
+          <img src="img/sala-fundamental.jpg" alt="Sala de aula fundamental" class="foto-espaco" onerror="this.style.display='none'" loading="lazy">
+          <div style="padding:1rem 1.2rem;"><h3 style="color:var(--azul);font-size:1.1rem;">Sala de Aula Fundamental</h3></div>
+        </div>
+        <div class="item-galeria cartao" style="padding:0;overflow:hidden;">
+          <img src="img/sala-infantil.jpg" alt="Sala de aula infantil" class="foto-espaco" onerror="this.style.display='none'" loading="lazy">
+          <div style="padding:1rem 1.2rem;"><h3 style="color:var(--azul);font-size:1.1rem;">Sala de Aula Infantil</h3></div>
+        </div>
+        <div class="item-galeria cartao" style="padding:0;overflow:hidden;">
+          <img src="img/sala-maker.jpg" alt="Sala maker e robótica" class="foto-espaco" onerror="this.style.display='none'" loading="lazy">
+          <div style="padding:1rem 1.2rem;"><h3 style="color:var(--azul);font-size:1.1rem;">Sala Maker e Robótica</h3></div>
+        </div>
+        <div class="item-galeria cartao" style="padding:0;overflow:hidden;">
+          <img src="img/secretaria.jpg" alt="Secretaria" class="foto-espaco" onerror="this.style.display='none'" loading="lazy">
+          <div style="padding:1rem 1.2rem;"><h3 style="color:var(--azul);font-size:1.1rem;">Secretaria</h3></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUÇÕES PEDAGÓGICAS -->
+  <section id="ensino" style="padding:4.5rem 0;background:#f0fdf4;">
+    <div class="container">
+      <div class="secao-titulo">
+        <h2>Soluções Pedagógicas</h2>
+        <p>Excelência em ensino com programas completos e integrados.</p>
+      </div>
+      <div class="grade-solucoes" style="display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;">
+        <div class="cartao">
+          <div style="width:50px;height:50px;background:rgba(217,119,6,.14);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:1rem;"><span style="font-size:1.5rem;">📖</span></div>
+          <h3 style="color:var(--azul);margin-bottom:.8rem;font-size:1.3rem;">Sistema Pitágoras</h3>
+          <p style="color:var(--cinza);line-height:1.7;">Sistema de ensino de ponta, consolidado no mercado entre os melhores do Brasil. Conteúdo estruturado, material didático completo e suporte pedagógico contínuo.</p>
+        </div>
+        <div class="cartao">
+          <div style="width:50px;height:50px;background:rgba(59,52,148,.12);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:1rem;"><span style="font-size:1.5rem;">🌎</span></div>
+          <h3 style="color:var(--azul);margin-bottom:.8rem;font-size:1.3rem;">Sistema Bilíngue Eduall</h3>
+          <p style="color:var(--cinza);line-height:1.7;">Programa completo de educação bilíngue para turmas do 1º ao 5º ano. Ao concluir, o aluno estará apto inclusive para intercâmbios, com inglês integrado ao dia a dia.</p>
+        </div>
+        <div class="cartao">
+          <div style="width:50px;height:50px;background:rgba(34,197,94,.14);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:1rem;"><span style="font-size:1.5rem;">🤖</span></div>
+          <h3 style="color:var(--azul);margin-bottom:.8rem;font-size:1.3rem;">Robótica e Maker — STEP</h3>
+          <p style="color:var(--cinza);line-height:1.7;">Do Maternal 2 ao 5º ano, o programa STEP conduz de forma integrada o pensamento computacional, lógica, introdução à programação e robótica, preparando para o futuro.</p>
+        </div>
+      </div>
+      <div style="margin-top:2.5rem;padding:2rem;background:#fff;border-radius:14px;border-left:5px solid var(--laranja);box-shadow:0 4px 15px rgba(0,0,0,.05);">
+        <p style="color:var(--cinza);line-height:1.7;font-size:1.05rem;">
+          <strong style="color:var(--azul);">Nossa proposta:</strong> Desde a base, no Maternal 1 e 2, nossos alunos já têm contato com outros idiomas, musicalização, atividades lúdicas e introdução ao pensamento computacional. Toda nossa proposta integra as disciplinas de forma fluida e divertida, com projetos interdisciplinares que valorizam o desenvolvimento de cada aluno em suas potencialidades.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TURMAS -->
+  <section id="turmas" style="padding:4.5rem 0;">
+    <div class="container">
+      <div class="secao-titulo">
+        <h2>Turmas Oferecidas</h2>
+        <p>Etapas cuidadosamente preparadas para cada fase de desenvolvimento.</p>
+      </div>
+      <div class="turmas-lista" style="display:grid;grid-template-columns:repeat(2,1fr);gap:2rem;">
+        <div style="padding:2rem;border-radius:14px;background:linear-gradient(135deg,#fff7ed,#ffedd5);border-left:5px solid var(--laranja);">
+          <h3 style="color:var(--laranja);font-size:1.3rem;margin-bottom:.8rem;">Maternal 1</h3>
+          <p style="color:var(--cinza);line-height:1.7;">Estímulos essenciais para os primeiros anos. Foco no vínculo afetivo, desenvolvimento motor, social e emocional, com muito carinho e segurança.</p>
+        </div>
+        <div style="padding:2rem;border-radius:14px;background:linear-gradient(135deg,#ecfdf5,#d1fae5);border-left:5px solid var(--verde);">
+          <h3 style="color:#15803d;font-size:1.3rem;margin-bottom:.8rem;">Maternal 2</h3>
+          <p style="color:var(--cinza);line-height:1.7;">Contato com idiomas, musicalização e introdução ao pensamento lógico por meio de brincadeiras. Início do programa STEP de forma lúdica e acessível.</p>
+        </div>
+        <div style="padding:2rem;border-radius:14px;background:linear-gradient(135deg,#eff6ff,#dbeafe);border-left:5px solid var(--azul);">
+          <h3 style="color:var(--azul);font-size:1.3rem;margin-bottom:.8rem;">Pré-Escola (4 a 5 anos)</h3>
+          <p style="color:var(--cinza);line-height:1.7;">Iniciação à leitura, escrita e raciocínio lógico. Projetos temáticos, convivência e autonomia. Continuidade do STEP e estímulo à curiosidade e criatividade.</p>
+        </div>
+        <div style="padding:2rem;border-radius:14px;background:linear-gradient(135deg,#fef3c7,#fde68a);border-left:5px solid #b45309;">
+          <h3 style="color:#92400e;font-size:1.3rem;margin-bottom:.8rem;">1º ao 5º ano — Fundamental I</h3>
+          <p style="color:var(--cinza);line-height:1.7;">Ensino estruturado com <strong>Sistema Pitágoras</strong> + <strong>Educação Bilíngue Eduall</strong> + <strong>STEP</strong> (robótica e programação). Desenvolvimento de raciocínio lógico, habilidades sociais, educação financeira e socioemocional.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INVESTIMENTO -->
+  <section id="investimento" style="padding:4.5rem 0;background:linear-gradient(135deg,#fff7ed 0%,#ffedd5 100%);">
+    <div class="container">
+      <div class="secao-titulo">
+        <h2>Investimento</h2>
+        <p>Conheça tudo o que está incluso e as condições especiais</p>
+      </div>
+      <div style="max-width:800px;margin:0 auto;">
+        <div style="background:#fff;padding:2.5rem;border-radius:16px;box-shadow:0 4px 20px rgba(0,0,0,.06);border-left:5px solid var(--laranja);margin-bottom:2rem;">
+          <h3 style="color:var(--azul);font-size:1.4rem;margin-bottom:1.5rem;">O que está incluso</h3>
+          <ul style="list-style:none;padding:0;">
+            <li style="padding:.6rem 0;border-bottom:1px dashed rgba(59,52,148,.15);color:var(--cinza);font-size:1.05rem;">✅ Material didático completo para o ano todo — Sistema Pitágoras</li>
+            <li style="padding:.6rem 0;border-bottom:1px dashed rgba(59,52,148,.15);color:var(--cinza);font-size:1.05rem;">✅ Educação Bilíngue — Programa Eduall</li>
+            <li style="padding:.6rem 0;border-bottom:1px dashed rgba(59,52,148,.15);color:var(--cinza);font-size:1.05rem;">✅ Robótica e pensamento computacional — Programa STEP</li>
+            <li style="padding:.6rem 0;border-bottom:1px dashed rgba(59,52,148,.15);color:var(--cinza);font-size:1.05rem;">✅ Projetos interdisciplinares e atividades complementares</li>
+            <li style="padding:.6rem 0;color:var(--cinza);font-size:1.05rem;">✅ Acompanhamento pedagógico constante e personalizado para cada criança</li>
+          </ul>
+        </div>
+        <div style="background:#fff;padding:2.5rem;border-radius:16px;box-shadow:0 4px 20px rgba(0,0,0,.06);border-left:5px solid var(--verde);margin-bottom:2rem;">
+          <h3 style="color:var(--azul);font-size:1.4rem;margin-bottom:1.5rem;">Condições Especiais</h3>
+          <ul style="list-style:none;padding:0;">
+            <li style="padding:.6rem 0;border-bottom:1px dashed rgba(34,197,94,.15);color:var(--cinza);font-size:1.05rem;">🎁 <strong>Desconto de pontualidade</strong> — para pagamentos até o vencimento</li>
+            <li style="padding:.6rem 0;color:var(--cinza);font-size:1.05rem;">👨‍👩‍👧‍👦 <strong>Desconto para irmãos</strong> — descontos especiais para 2 ou mais filhos matriculados</li>
+          </ul>
+        </div>
+        <div style="background:var(--azul);color:#fff;padding:2.5rem;border-radius:16px;text-align:center;">
+          <h3 style="font-size:1.4rem;margin-bottom:1rem;">Quer saber o valor exato para a turma do seu filho?</h3>
+          <p style="margin-bottom:1.5rem;opacity:.95;">Responda a algumas perguntas rápidas e receba os valores e condições de forma personalizada.</p>
+          <a href="https://bit.ly/RoboPort" target="_blank" rel="noopener" class="btn-branco" data-cta="chatbot" data-local="investimento">Solicitar valores</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section id="depoimentos" style="padding:4.5rem 0;background:#eff6ff;">
+    <div class="container">
+      <div class="secao-titulo">
+        <h2>Depoimentos de Pais</h2>
+        <p>Parceria que constrói gerações</p>
+      </div>
+      <div class="grade-depoimentos" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;">
+        <div class="cartao">
+          <p style="font-style:italic;color:#374151;margin-bottom:.8rem;line-height:1.7;">Minha experiência com a Escola Portinari começou há muitos anos! Sou ex-aluna e, hoje, poder ter o privilégio de ver meu filho estudar nessa escola que marcou tanto a minha infância é muito gratificante! A confiança na Portinari é gigante e, com certeza, assim como marcou a minha trajetória estudantil, tenho certeza de que também marcará a vida do meu filho! Meu muito obrigada à Escola Portinari por tanta dedicação!</p>
+          <p style="font-weight:700;color:var(--azul);font-size:.95rem;">— Bruna, mamãe do Yann</p>
+        </div>
+        <div class="cartao">
+          <p style="font-style:italic;color:#374151;margin-bottom:.8rem;line-height:1.7;">Escolher a Escola Portinari foi algo muito natural e intuitivo. A minha experiência como ex-aluna deixou tantas boas lembranças e saudades no meu coração que eu não poderia querer nada diferente disso para minha filha, Cecília. Uma escola responsável, acolhedora e lúdica, com muita competência e dedicação ao ensino.</p>
+          <p style="font-weight:700;color:var(--azul);font-size:.95rem;">— Helem, mamãe da Cecília</p>
+        </div>
+        <div class="cartao">
+          <p style="font-style:italic;color:#374151;margin-bottom:.8rem;line-height:1.7;">"A Escola Portinari faz parte de uma etapa muito especial da nossa família. Meus três filhos estudaram lá desde a Educação Infantil; dois já concluíram o 5º ano e um ainda faz parte da escola. É uma escola acolhedora e muito próxima das famílias, que acompanha com carinho e dedicação o desenvolvimento de cada criança. Somos muito gratos por todo o aprendizado, cuidado e pela base sólida que proporcionou aos nossos filhos, preparando-os com maestria para os próximos passos da vida escolar."</p>
+          <p style="font-weight:700;color:var(--azul);font-size:.95rem;">— Gabrielle, mamãe da Amanda</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" style="padding:4.5rem 0;">
+    <div class="container">
+      <div style="background:var(--azul);color:#fff;border-radius:16px;padding:3rem;text-align:center;">
+        <h2 style="font-size:2rem;margin-bottom:1rem;">Garanta a vaga do seu filho!</h2>
+        <p style="margin-bottom:1rem;opacity:.9;">Tire todas as dúvidas e agende sua visita. Venha conhecer de perto a Escola Portinari!</p>
+        <div style="background:rgba(255,255,255,.15);padding:1rem;border-radius:10px;margin:1.5rem auto;display:inline-block;">
+          ✓ <strong style="color:#fde68a;">Desconto de pontualidade</strong> e <strong style="color:#fde68a;">desconto para irmãos</strong> (2 ou 3 filhos)!
+        </div>
+        <div style="margin:1.5rem 0;line-height:2;">
+          <p>E-mail: <strong>escola_portinari@hotmail.com</strong></p>
+          <p>Atendimento: <strong>07:00 às 11:30 / 13:00 às 17:30</strong></p>
+          <p>Instagram: <strong>@escolaportinari</strong></p>
+        </div>
+        <a href="https://bit.ly/RoboPort" target="_blank" rel="noopener" class="btn-branco" style="margin-top:1rem;" data-cta="chatbot" data-local="contato">Agendar Visita</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer style="background:var(--escuro);color:#fff;text-align:center;padding:2.5rem 0;margin-top:2rem;">
+    <div class="container">
+      <p style="font-size:1.1rem;font-weight:600;margin-bottom:.5rem;"><strong>Escola Portinari</strong> — juntos voamos mais alto!</p>
+      <p style="opacity:.8;font-size:.95rem;">escola_portinari@hotmail.com |
+        <a href="https://wa.me/5573998303999?text=Olá! Gostaria de falar com a Secretaria da Escola Portinari." target="_blank" rel="noopener" style="color:#fff;" data-cta="secretaria" data-local="rodape">WhatsApp da Secretaria: (73) 99830-3999</a>
+      </p>
+      <p style="opacity:.8;font-size:.95rem;">Segunda a Sexta: 07:00–11:30 / 13:00–17:30</p>
+      <p style="margin-top:.8rem;opacity:.7;font-size:.9rem;">Instagram: <a href="https://instagram.com/escolaportinari" target="_blank" rel="noopener" style="color:var(--laranja);text-decoration:none;">@escolaportinari</a></p>
+      <p style="margin-top:1rem;opacity:.5;font-size:.85rem;">© 2026 — Matrículas 2027 abertas. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+</div>
+
+<!-- CTA fixo no mobile -->
+<div class="cta-fixo">
+  <a href="https://bit.ly/RoboPort" target="_blank" rel="noopener" class="btn-principal" data-cta="chatbot" data-local="fixo-mobile">Agendar Visita</a>
+</div>
+
+<script>
+// Rastreamento de cliques (Google Ads)
+// Substitua AW-XXXXXXXXXX/SEU_ROTULO pelo ID/rótulo da conversão criada no Google Ads
+document.querySelectorAll('[data-cta]').forEach(function(el){
+  el.addEventListener('click', function(){
+    if (typeof gtag !== 'function') return;
+    var tipo = el.getAttribute('data-cta');
+    var local = el.getAttribute('data-local');
+    if (tipo === 'chatbot') {
+      gtag('event', 'conversion', {'send_to': 'AW-XXXXXXXXXX/SEU_ROTULO'});
+    }
+    gtag('event', 'clique_' + tipo, {'local_botao': local});
+  });
+});
+</script>
+</body>
+</html>
